@@ -35,5 +35,6 @@ mapshaper -i <in> snap -simplify interval=200 stats -o <out>
 - 選択地物を削除
 
 #### 気象庁データとの重複の削除
+- (Optional) ビュー -> ツールバー -> 高度なデジタイズツールバー
 - パートを削除
 - 国後島、択捉島、歯舞群島、色丹島を削除
