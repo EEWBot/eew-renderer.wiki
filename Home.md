@@ -38,3 +38,12 @@ mapshaper -i <in> snap -simplify interval=200 stats -o <out>
 - (Optional) ビュー -> ツールバー -> 高度なデジタイズツールバー
 - パートを削除
 - 国後島、択捉島、歯舞群島、色丹島を削除
+
+### 国土数値情報 湖沼データ W09  
+- 属性テーブル
+- フィールド計算機を開く  
+![image](https://github.com/user-attachments/assets/d99dd9de-fa6e-4d5c-94ce-6acfa183e6da)
+- 式による地物選択 -> `"area" <= 10000000`
+- 選択地物を削除
+- (Optional) フィールド削除 -> 全フィールドを削除
+- 保存
