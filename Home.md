@@ -22,7 +22,7 @@ mapshaper -i <in> snap -explode -simplify 0.1 keep-shapes stats -o <out>
 
 ### その他
 ```sh
-mapshaper -i <in> snap -simplify interval=200 stats -o <out>
+mapshaper -i <in> -simplify weighted keep-shapes interval=150m -o stats -o <out>
 ```
 
 
